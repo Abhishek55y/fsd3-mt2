@@ -2,7 +2,7 @@
 
 Full-stack web application built for the **Full Stack Development – MT2 Practical Examination**. Students can report lost or found items on campus, search and filter submitted reports, view full report details, and update an item's status when claimed or returned.
 
-> **Note on naming:** This local project folder is named `fsd3-project`. Per the exam PDF, create your GitHub repository as **`fsd3-mt2`** if required by your submission form, then push this folder's contents to it.
+> **Repository Name:** `fsd3-mt2`
 
 ## Tech Stack
 
@@ -13,7 +13,7 @@ Full-stack web application built for the **Full Stack Development – MT2 Practi
 ## Project Structure
 
 ```text
-fsd3-project/
+fsd3-mt2/
 ├── frontend/
 │   ├── public/
 │   │   ├── _redirects
