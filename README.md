@@ -9,6 +9,7 @@ Full-stack web application built for the **Full Stack Development – MT2 Practi
 - **Frontend:** React.js (Vite), React Router, Vanilla CSS, Fetch API
 - **Backend:** Node.js, Express.js, CORS, dotenv
 - **Database:** MongoDB & Mongoose (`CampusLostFoundDB` / `items` collection)
+- **Live URL:** https://fsd3-mt2-bo06.onrender.com
 
 ## Project Structure
 
