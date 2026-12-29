@@ -137,8 +137,8 @@ Edit `frontend/.env` with your actual name and roll number (shown in the footer 
 
 ```env
 VITE_API_BASE_URL=http://localhost:5000/api
-VITE_STUDENT_NAME=Your Full Name
-VITE_ROLL_NUMBER=Your Roll Number
+VITE_STUDENT_NAME=Abhishek Kumar
+VITE_ROLL_NUMBER=2500320100045
 ```
 
 Start the frontend dev server:

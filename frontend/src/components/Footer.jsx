@@ -1,7 +1,7 @@
 import React from 'react';
 
-const STUDENT_NAME = import.meta.env.VITE_STUDENT_NAME || 'Your Full Name';
-const ROLL_NUMBER = import.meta.env.VITE_ROLL_NUMBER || 'Your Roll Number';
+const STUDENT_NAME = import.meta.env.VITE_STUDENT_NAME || 'Abhishek Kumar';
+const ROLL_NUMBER = import.meta.env.VITE_ROLL_NUMBER || '2500320100045';
 
 function Footer() {
   return (
